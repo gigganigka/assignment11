@@ -1,0 +1,7 @@
+AI ASSISTANCE RECORD — DOCUMENTATION UPDATE
+Confirmation recorded: 2026-12-03
+
+Student statement: “I personally tested the game for Assignment 11. Everything works.”
+Russian: «Я лично проверил игру по заданию 11. Всё работает».
+
+The manual gameplay check was performed by the project author. Codex updated README.md and the verification documentation at the author's request. This commit changes documentation only; it does not claim that the assistant performed the author's playtest.

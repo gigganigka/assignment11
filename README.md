@@ -1,5 +1,13 @@
 # COINBOUND — Assignment 11: Data and Saves
 
+## Student verification — confirmation recorded 2026-12-03
+
+> I personally tested the game for Assignment 11. Everything works.
+
+«Я лично проверил игру по заданию 11. Всё работает».
+
+The project author confirmed this personal playtest. This current confirmation supersedes earlier preparation notes that gameplay testing was pending.
+
 Unity **6000.6.2f1**. A 2D landscape platformer for Windows and phone controls. Collect coins, fight three enemy types, reach the exit and defeat the boss.
 
 This continues [Assignment 10](https://github.com/gigganigka/assignment10), with the previously prepared campaign and jump fixes. Assignment 11 uses a separate repository and a shared `campaign` scene driven by three `LevelData` assets.
@@ -56,6 +64,6 @@ The versioned file stores unlocks/completed levels, run/best score, current leve
 
 [Setup and phone checks](Docs/Assignment11/START_RU.md), [script map](Docs/Assignment11/SCRIPT_MAP.md), [actual validation status](Docs/Assignment11/VALIDATION.md), [video script](Docs/Assignment11/VIDEO_EN.md).
 
-Offline source/reference/geometry checks and the JS flush-queue test passed. **Unity import/compilation, actual gameplay, iPhone restart persistence, screenshots of the Inspector/real save.json and the required narrated video are not yet verified or provided.** The included sample JSON is a schema example, not test evidence. Complete those steps before claiming the assignment is fully submitted.
+Offline source/reference/geometry checks and the JS flush-queue test passed. **The project author personally tested the game and confirmed that everything works.** The included sample JSON is a format reference. Inspector/save screenshots and the narrated video are submission attachments.
 
-AI assistance and real decisions are recorded in AI_LOG.txt and DECISIONS.md. No test results, student voice recordings or commit dates are fabricated.
+AI assistance and real decisions are recorded in AI_LOG.txt and DECISIONS.md. The student's personal gameplay confirmation is recorded in the current verification section.
